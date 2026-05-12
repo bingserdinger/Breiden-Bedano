@@ -1,0 +1,80 @@
+[gd_scene format=3 uid="uid://3deg7yix6wqs"]
+
+[ext_resource type="Script" uid="uid://dfo834wqaier" path="res://player.gd" id="1_f3sb7"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_f3sb7"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_fj7yv"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fj7yv"]
+transparency = 1
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_f3sb7"]
+points = PackedVector3Array(-0.12520654, -0.532801, -0.4805069, 0.022783129, 0.4760704, 0.49888408, 0.16971254, 0.5591441, 0.46417162, 0.23105091, -0.8035912, 0.32045516, 0.40741014, 0.651043, -0.24352328, -0.4827893, 0.59484255, 0.082213186, -0.3628679, -0.68231165, 0.2896967, 0.46904355, -0.65452886, -0.06627126, -0.12744367, 0.8427015, -0.33810276, -0.39343542, -0.6839421, -0.24471663, 0.43825462, 0.62330925, 0.20084947, 0.0841477, 0.977454, 0.11479468, -0.06820232, -0.9764576, -0.12927033, 0.20054972, -0.56312895, -0.4514544, -0.18552664, 0.59545326, -0.4534751, -0.27336287, 0.59226835, 0.40775412, -0.0069364863, -0.47682306, 0.49966025, 0.37582088, -0.5886136, 0.31695515, 0.111579016, 0.5630594, -0.48117727, -0.41725034, 0.5278656, -0.27049688, -0.48454633, -0.59697217, -0.06650971, -0.27974695, 0.90856135, 0.05333608, -0.25019687, -0.8807117, 0.20531891, 0.263647, -0.90277094, -0.1273943, 0.29336792, 0.8715263, -0.15719566, 0.3734115, -0.5263189, -0.32824618, 0.4996626, 0.47664148, -0.0068885577, 0.053105574, 0.8750009, 0.32470253, -0.15454252, -0.5908538, 0.4658794, -0.09727988, -0.7823577, -0.39818847, -0.3876489, -0.49817133, 0.31564978, -0.30067965, -0.58799505, -0.38890144)
+
+[node name="World" type="Node3D" unique_id=677954566]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1174033687]
+transform = Transform3D(-0.8660254, -0.35966992, 0.34732923, 0, 0.6946584, 0.7193398, -0.50000006, 0.6229665, -0.6015918, 0, 0, 0)
+shadow_enabled = true
+
+[node name="CSGBox3D7" type="CSGBox3D" parent="." unique_id=2146126327]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.986855, -42.062206, -33.38181)
+use_collision = true
+size = Vector3(12.427246, 1, 0.6723633)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1755038338]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7538986, -0.4995, 0.6218834)
+use_collision = true
+size = Vector3(146.93257, 0.001, 127.70591)
+material = SubResource("StandardMaterial3D_f3sb7")
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=1425155448]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.4934273, 3.757504, -16.690905)
+use_collision = true
+size = Vector3(12.427246, 1, 0.6723633)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="." unique_id=489573765]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -70.75698, 10.154891, 1.2437668)
+use_collision = true
+size = Vector3(2.403021, 12.673346, 127.70591)
+material = SubResource("StandardMaterial3D_f3sb7")
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="." unique_id=1545150929]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.747187, 2.0829868, -22.793293)
+use_collision = true
+size = Vector3(12.427246, 1, 0.6723633)
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="." unique_id=1157641932]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.297035, 3.9283693, -33.304787)
+use_collision = true
+size = Vector3(6.1657715, 1.0537109, 0.6723633)
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="CSGBox3D5" unique_id=865468135]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.776121, 3.9283693, 12.573265)
+use_collision = true
+size = Vector3(6.1657715, 1.0537109, 0.6723633)
+
+[node name="CSGBox3D6" type="CSGBox3D" parent="." unique_id=838419120]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.856794, 0.10675502, -29.047295)
+use_collision = true
+size = Vector3(11.665405, 1, 2.6020625)
+
+[node name="Player" type="CharacterBody3D" parent="." unique_id=1856627831]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3794298, 0)
+script = ExtResource("1_f3sb7")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Player" unique_id=143867532]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.012060165, 1.0721868, -0.08322322)
+mesh = SubResource("CapsuleMesh_fj7yv")
+surface_material_override/0 = SubResource("StandardMaterial3D_fj7yv")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Player" unique_id=2079494874]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.012060165, 1.0721868, -0.08322322)
+shape = SubResource("ConvexPolygonShape3D_f3sb7")
+
+[node name="Head" type="Node3D" parent="Player" unique_id=1949770033]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5793874, 0)
+
+[node name="Camera3D" type="Camera3D" parent="Player/Head" unique_id=1023698730]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.056853294, 0)
